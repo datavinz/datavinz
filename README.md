@@ -18,6 +18,7 @@ Soluzioni costruite solo con il motore SQL Server, T-SQL e SQL Server Agent, sen
 | Repository | Che cosa fa |
 |---|---|
 | [sqlserver-error-handling](https://github.com/datavinz/sqlserver-error-handling) | Modello di stored procedure con `TRY/CATCH`, `XACT_ABORT` e `THROW`: rollback completo, mail di errore e rilancio dell'errore al job |
+| [sqlserver-modular-cdc](https://github.com/datavinz/sqlserver-modular-cdc) | Procedura che storicizza una qualsiasi tabella in SCD1, SCD2 o con cancellazione logica, generando l'SQL da pochi parametri |
 
 ## Altri track
 
