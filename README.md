@@ -1,15 +1,8 @@
 # datavinz
 
-**Data Engineer orientato a SQL Server.** Progetto processi di caricamento, storicizzazione e monitoraggio con T-SQL e SQL Server Agent.
+**Data Engineer orientato a SQL Server.** 
 
-Qui pubblico le mie soluzioni, organizzate per track tecnologici: ogni repository mostra una soluzione con il codice, le scelte tecniche e i limiti, documentati in italiano.
-
-## Competenze
-
-- **T-SQL:** stored procedure, gestione degli errori con transazioni, SQL dinamico, CTE
-- **SQL Server:** SQL Server Agent, Database Mail, SQL Server Audit, viste di sistema per il monitoraggio
-- **Modellazione dei dati:** storicizzazione SCD1 e SCD2, cancellazione logica
-- **Python:** script di supporto per controlli e automazione
+Qui pubblico alcune delle mie soluzioni, organizzate per track tecnologici: ogni repository mostra una soluzione con il codice, le scelte tecniche e i limiti, documentati in italiano.
 
 ## Track: SQL Server Native
 
